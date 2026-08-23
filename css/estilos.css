@@ -1,0 +1,159 @@
+ 
+        :root {
+            --color-tech-dark: #0f172a; /* Azul noche muy oscuro */
+            --color-tech-blue: #0284c7; /* Azul eléctrico */
+            --color-accent: #ff5722; /* Naranja vibrante para ventas */
+            --color-bg-light: #f8fafc;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--color-bg-light);
+            color: #334155;
+        }
+
+        /* 1. Barra de Anuncios */
+        .promo-bar {
+            background: linear-gradient(90deg, var(--color-tech-blue) 0%, #0369a1 100%);
+            color: white;
+            font-size: 0.85rem;
+            font-weight: 500;
+            padding: 8px 0;
+            text-align: center;
+            letter-spacing: 0.5px;
+        }
+
+        /* 2. Navegación Principal */
+        .navbar {
+            background-color: white;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            padding: 15px 0;
+        }
+        .navbar-brand {
+            font-weight: 900;
+            font-size: 1.8rem;
+            color: var(--color-tech-dark) !important;
+            letter-spacing: -1px;
+        }
+        .navbar-brand span { color: var(--color-tech-blue); }
+        .nav-link {
+            font-weight: 600;
+            color: var(--color-tech-dark) !important;
+            margin: 0 10px;
+            transition: color 0.3s;
+        }
+        .nav-link:hover { color: var(--color-tech-blue) !important; }
+        
+        .btn-cart {
+            background-color: var(--color-tech-dark);
+            color: white;
+            border-radius: 50px;
+            padding: 8px 20px;
+            transition: all 0.3s;
+        }
+        .btn-cart:hover { background-color: var(--color-tech-blue); color: white; transform: translateY(-2px); }
+
+        /* 3. Hero Section (Banner Principal) */
+        .hero {
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.95) 0%, rgba(2, 132, 199, 0.85) 100%), url('https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=2034&auto=format&fit=crop') center/cover;
+            padding: 120px 0;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero h1 { font-weight: 900; font-size: 3.5rem; line-height: 1.1; margin-bottom: 20px; }
+        .hero p { font-size: 1.2rem; opacity: 0.9; margin-bottom: 30px; font-weight: 300; }
+        .btn-accent {
+            background-color: var(--color-accent);
+            color: white;
+            font-weight: 700;
+            border-radius: 5px;
+            padding: 12px 30px;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            border: none;
+            box-shadow: 0 4px 15px rgba(255, 87, 34, 0.4);
+            transition: all 0.3s ease;
+        }
+        .btn-accent:hover {
+            background-color: #e64a19;
+            transform: scale(1.05);
+            color: white;
+        }
+
+        /* 4. Tarjetas de Características */
+        .features-section { margin-top: -40px; position: relative; z-index: 10; }
+        .feature-card {
+            background: white;
+            padding: 25px 20px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            text-align: center;
+            height: 100%;
+            transition: transform 0.3s;
+        }
+        .feature-card:hover { transform: translateY(-10px); }
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--color-tech-blue);
+            margin-bottom: 15px;
+        }
+
+        /* 5. Productos Destacados */
+        .section-title { font-weight: 800; color: var(--color-tech-dark); margin-bottom: 40px; text-transform: uppercase; }
+        .section-title span { color: var(--color-tech-blue); }
+        
+        .product-card {
+            background: white;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 20px;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        .product-card:hover {
+            border-color: var(--color-tech-blue);
+            box-shadow: 0 15px 30px rgba(2, 132, 199, 0.1);
+        }
+        .product-badge {
+            position: absolute; top: 15px; left: -10px;
+            background: var(--color-accent); color: white;
+            font-size: 0.75rem; font-weight: bold;
+            padding: 5px 15px; border-radius: 0 20px 20px 0;
+            box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+        }
+        .product-img {
+            height: 200px; width: 100%;
+            object-fit: contain;
+            margin-bottom: 20px;
+            transition: transform 0.5s;
+        }
+        .product-card:hover .product-img { transform: scale(1.1); }
+        .product-brand { font-size: 0.8rem; color: #64748b; font-weight: 700; text-transform: uppercase; }
+        .product-title { font-size: 1.1rem; font-weight: 700; color: var(--color-tech-dark); margin-bottom: 10px; min-height: 50px; }
+        .product-price { font-size: 1.5rem; font-weight: 900; color: var(--color-tech-blue); }
+        .product-price small { font-size: 0.9rem; color: #94a3b8; text-decoration: line-through; margin-left: 10px; }
+        
+        .btn-add {
+            background-color: var(--color-tech-dark);
+            color: white; width: 100%; font-weight: 600;
+            padding: 10px; border-radius: 6px; border: none;
+            margin-top: 15px; transition: background 0.3s;
+        }
+        .btn-add:hover { background-color: var(--color-accent); }
+
+        /* 6. Footer Moderno */
+        footer { background-color: var(--color-tech-dark); color: #cbd5e1; padding: 60px 0 20px; margin-top: 60px; }
+        footer h5 { color: white; font-weight: 700; margin-bottom: 25px; }
+        footer ul { list-style: none; padding: 0; }
+        footer ul li { margin-bottom: 12px; }
+        footer a { color: #cbd5e1; text-decoration: none; transition: color 0.3s; }
+        footer a:hover { color: var(--color-tech-blue); padding-left: 5px; }
+        .social-circle {
+            display: inline-flex; justify-content: center; align-items: center;
+            width: 40px; height: 40px; border-radius: 50%;
+            background: rgba(255,255,255,0.1); color: white;
+            margin-right: 10px; transition: all 0.3s;
+        }
+        .social-circle:hover { background: var(--color-tech-blue); transform: translateY(-3px); }
+    
